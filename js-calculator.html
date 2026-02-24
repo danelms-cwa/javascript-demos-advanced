@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JavaScript Calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <a href="index.html"><h1>JavaScript Examples (More Advanced)</h1></a>
+        </header>
+        
+        <main>
+            <!--Number field for number 1-->
+            <input type="number" id="num1">
+            <!--Dropdown box for mathematical operators-->
+            <select id="operator">
+                <option value="+">+</option>
+                <option value="-">-</option>
+                <option value="*">*</option>
+                <option value="/">/</option>
+            </select>
+            <!--Number field for number 2-->
+            <input type="number" id="num2">
+
+            <button onclick="calculate()">Calculate</button>
+
+            <!--Empty paragraph waiting to be populated-->
+            <p id="result"></p>
+
+            <p>Above this text there are two inputs for numbers, and a dropdown box for selecting different mathematical operators.<br>The "Calculate" button is tied to an onclick event which triggers the <b>calculate()</b> JavaScript functions, seen below.</p>
+            
+            <h2>HTML</h2>
+            <img class="code" src="image-01.png">
+
+            <h2>JavaScript</h2>
+            <img class="code" src="image-02.png">
+
+            <p>The JavaScript uses selection statements (if, else if) to select the behaviour branch to use. For example, if + is selected, we can add two numbers together! The first selection statement that is found to be true is the one that will be used. If you have experience in other programming languages (Python, C#, etc.) you may have noticed that unlike them, JavaScript uses === for <b>exactly equal to</b>, but == also exists in JS. What is the difference between == and === in JS?</p>
+            <p>Click <b><a href="image-02.png" style="color:purple" target="_blank">here</a></b> to see a larger version of the JS image.</p>
+        </main>
+
+    <!--Link to an external JS file!-->
+    <script src="scripts/calculator.js"></script>
+    </body>
+</html>
+

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JavaScript Clock</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <a href="index.html"><h1>JavaScript Examples (More Advanced)</h1></a>
+        </header>
+        
+        <main>
+            <!--Empty header, ready to display the time-->
+            <h1 id="clock"></h1>
+        </main>
+
+        <main>
+            <p>Above is a clock being generated using JavaScript. It gets the local time from a new Date object to trigger the toLocaleTimeString() function (which is built into JS and gets our local time as text!).</p>
+            <p>The JavaScript uses setInterval(updateClock, 1000) to call our updateClock() function every 1000ms (so the clock updates every second!).</p>
+            <p>Try refreshing the page. Did you notice that it takes about a second for the clock to load in? Why do you think this might be?</p>
+            <h2>HTML</h2>
+            <img class="code" src="image-05.png">
+            <h2>JavaScript</h2>
+            <img class="code" src="image-06.png">
+        </main>
+
+    <script src="scripts/clock.js"></script>
+    </body>
+</html>

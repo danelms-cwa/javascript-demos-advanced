@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JavaScript Submittable Form</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <a href="index.html"><h1>JavaScript Examples (More Advanced)</h1></a>
+        </header>
+ 
+        <main>
+            <form id="myForm">
+                <label>Name:</label>
+                <input type="text" placeholder="e.g., John Doe" id="nameInput">
+                <br><br>
+
+                <label>Email:</label>
+                <input type="email" placeholder="e.g., example@site.com">
+                <br><br>
+
+                <label>I want to receive marketing emails:</label>
+                <input type="checkbox">
+                <br><br>
+
+                <button type="button" id="submitButton" onclick="clearForm()">Click Me</button>
+            </form>
+        </main>
+        <main>
+            <p>Above is a simple input form (with text, email, and checkbox inputs).<br> The "Click Me" button is tied to an onclick event which triggers the <b>clearForm()</b> function (this is stored in the "submit-form.js" file).</p>
+            <img class="code" src="image-03.png">
+            <p>Notice that this time, we still use the &ltscript&gt tag but we <b>do not</b> write the JS here, we link to a separate file using src (this is much better practice!).<br><br>The JavaScript is fairly straightforward. It retrieves some data from the form first of all (the entered name) to use later. Then, it clears the form (to make it look like it has submitted) before thanking the person who submitted the information via an alert() pop up. If you don't know how to use an alert() pop up, look at <b><a href="https://danelms-cwa.github.io/javascript-demos/index.html" style="color:purple">the previous JavaScript examples!</a></b></p>
+            <img class="code" src="image-04.png">
+        </main>
+        <!--External JS file being used!-->
+        <script src="scripts/submit-form.js"></script>
+    </body>
+</html>
+

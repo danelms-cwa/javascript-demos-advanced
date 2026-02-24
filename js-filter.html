@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JavaScript Examples</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <a href="index.html"><h1>JavaScript Examples (More Advanced)</h1></a>
+        </header>
+        
+        <main>
+            <!--the even for calling the function is "onkeyup", i.e., when a letter is typed!-->
+            <input type="text" id="search-box" placeholder="Type to filter" onkeyup="filterItems()">
+
+            <div id="item-container">
+                <!--div class for the items which will be filtered-->
+                <div class="item">
+                    <img class="item-image" src="fruit/apple.png">
+                    Apple
+                </div>
+                <div class="item">
+                    <img class="item-image" src="fruit/banana.png">
+                    Banana
+                </div>
+                <div class="item">
+                    <img class="item-image" src="fruit/orange.png">
+                    Orange
+                </div>
+                <div class="item">
+                    <img class="item-image" src="fruit/grapes.png">
+                    Grapes
+                </div>
+            </div>
+        </main>
+            
+        <main>
+            <p>This example shows how JavaScript can be used to drastically change pages using the DOM.<br><br> We have a filter/search box which works by narrowing down the items based on whether or not they contain some text we have typed in, e.g., if we search "a" or "A", every fruit will still appear, as they all contain the letter A.<br><br> If we search "ap" we can narrow it down to Apple and Grape!</p>
+            <p>This is another example of an event-driven program (in fact, all of the examples today have been!), the event that triggers the JS function is <b>onkeyup</b> (when a key on the keyboard has been pressed and released). <br><br>Try holding down a key, when does the page update?</p>
+            <h2>HTML</h2>
+            <img class="code" src="image-07.png">
+            <h2>JavaScript</h2>
+            <img class="code" src="image-08.png">
+            <p>This example is a bit more complicated, I recommned looking at <a style="color: purple;" href="https://www.w3schools.com/js/js_loop_for.asp">W3Schools - JavaScript For Loop</a> for more info on for loops!</p>
+        </main>
+        <script src="scripts/filter.js"></script>
+    </body>
+</html>

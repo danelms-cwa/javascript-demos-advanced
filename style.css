@@ -1,0 +1,127 @@
+*
+{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body
+{
+    margin: 0px;
+    background-color: rgb(81, 60, 83);
+}
+header
+{
+    width: 100%;
+    height: 60px;
+    text-align: center;
+    background-color: rgb(33,33,33);
+    color: white;
+    padding-top: 2px;
+    padding-bottom: 10px;
+}
+ul
+{
+    list-style: none;
+    text-align: center;
+    width: 100%;
+    padding: 0px;
+}
+nav
+{
+    width: 80%;
+    margin-left: 10%;
+    overflow: hidden;
+}
+.button
+{
+    width: 100%;
+}
+.button-link
+{
+    display: block;
+    text-decoration: none;
+    color: white;
+    width: 100%;
+    height: 100%;
+    padding: 10px 0px;
+    background-color: rgb(33,33,33);
+    border-radius: 15px;
+    margin-bottom: 4px;
+}
+li :hover
+{
+    background-color: white;
+    color: rgb(33,33,33);
+}
+a
+{
+    text-decoration: none;
+    color: white;
+}
+main
+{
+    background-color: white;
+    width: 600px;
+    padding: 25px;
+    margin-top: 25px;
+    margin-left: calc(50% - 325px);
+    box-shadow: 5px 5px;
+    margin-bottom: 30px;
+}
+.screenshot
+{
+    width: 400px;
+    margin-left: 100px;
+    height: auto;
+}
+.code
+{
+    width: 100%;
+}
+button
+{
+    padding: 10px;
+    margin-left: auto;
+}
+option, input
+{
+    font-size: 12pt;
+}
+input
+{
+    overflow: auto;
+}
+#clock
+{
+    font-size: 40pt;
+    text-align: center;
+    background-color: rgb(26, 26, 26);
+    color: chartreuse;
+    font-family: monospace;
+    border-radius: 12px;
+}
+#item-container
+{
+    display: flex;
+    flex-wrap: wrap;
+}
+.item
+{
+    margin-top: 2px;
+    border-style: solid;
+    border-width: 2px;
+    width: 40%;
+    margin-left: 6%;
+    margin-bottom: 10px;
+    text-align: center;
+    border-radius: 3px;
+}
+.item-image
+{
+    width: 100%;
+    height: auto;
+}
+#search-box
+{
+    width: 50%;
+    margin-bottom: 10px;
+    margin-left: 25%;
+}
